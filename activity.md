@@ -9,7 +9,8 @@ Activity 1
 Activity 3:Morphology chart 
 |SI.NO |Subfunctions |Means 1 |Means 2 |Means 3 |
 |------|-------------|--------|--------|--------|
-|1 |conveying fruits to machine |<img src="https://user-images.githubusercontent.com/105410038/171459438-73ed053e-5a18-4745-99b6-e78ad071a24f.png" width="70" height="100"> |<img src="https://user-images.githubusercontent.com/105410038/171460699-bc543a15-f199-47bd-bf57-ee8a2d5a2445.png" width="70" height="100"> |
+|1 |conveying fruits to machine |<img src="https://user-images.githubusercontent.com/105410038/171459438-73ed053e-5a18-4745-99b6-e78ad071a24f.png" width="70" height="100"> |<img src="https://user-images.githubusercontent.com/105410038/171460699-bc543a15-f199-47bd-bf57-ee8a2d5a2445.png" width="70" height="100"> | |
+|2 |Sensing |
 
 
                         

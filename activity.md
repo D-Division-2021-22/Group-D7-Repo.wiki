@@ -1,4 +1,4 @@
-## Activity 1
+## Activity: 1
 |SI.NO |Function from user perspective |Function from Designer perspective |
 |------|-------------------------------|-----------------------------------|
 |1 |Sorting of fruits based on color |Battery should be used |

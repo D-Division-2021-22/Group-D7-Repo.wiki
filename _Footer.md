@@ -1,4 +1,4 @@
-# Identify constraints
+# 1.4 Identify constraints
 step 1: prepare a list of design constraints
 ## Table 4: Identified constraints
 SI.NO|  Constraints  |
@@ -9,23 +9,9 @@ SI.NO|  Constraints  |
 |04| Were easy and fast working |
 |05| Generally, the fruits are graded based on size,color weight etc|
 |06| Where machine should be ready on one month|
-## Problem version:-
+## Problem version 1.2:-
 Design the fruits sorting machine. which is able to do accurate and hygienic which should be less weighted,cost should be within Rs.3500 were easy and fast working
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#  Establish Functions
+#1.5 Establish Functions
 step1:Prepare a list of desing function
  ## Table 5:Identified Function
 SI.NO|  Function   |
@@ -38,5 +24,5 @@ SI.NO|  Function   |
 |06  | It should be differentiate based on colour og fruits|
 
 
-## Problem definition version :-
+## Problem definition version 1.3 :-
  Design a semi-automatic fruits sorting machine. which is able to do accurate and hygienic process it should be portable and user-friendly, were easy and fast work,budget to build should not exceed Rs.3500 and it should be charged in short time and long last and Its should differentiate based on colour of fruit.

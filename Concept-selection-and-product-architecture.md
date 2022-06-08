@@ -32,7 +32,9 @@ Selected concept
 |<img src="https://user-images.githubusercontent.com/105410038/172694302-e9888558-9e6d-4dab-b772-42d708b41c63.jpg" width="300" height="300" >|
 
 PRODUCT ARCHITECTURE
+
 Function clustering
+
 |<img src="https://user-images.githubusercontent.com/105410038/172695100-15884517-0815-4b77-afda-535cdbcec22a.png" width="300" height="300">|
 
 

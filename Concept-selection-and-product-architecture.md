@@ -3,4 +3,22 @@
  |<img src="https://user-images.githubusercontent.com/105410038/172683621-1fc5b217-5196-458e-966a-09c7f1874030.jpeg" width="300" height="300">| <img src="https://user-images.githubusercontent.com/105410038/172685504-48be87cd-d996-475f-a393-3075793a0906.png" width="300" height="300">|
 
 
+ Task 1: Assigning weights to objectives
+|Objectives |Weights |
+|-----------|--------|
+|Safety |4 |
+|Ease to use |4 |
+|Potability |3 |
+|Use of standard parts |3 |
+|Cost |3 |
+  
+Task 2:Phug chart 
+|Design objectives |Weights |Design 1 |Design 2 |Design 3 |
+|------------------|--------|---------|---------|---------|
+|Safety |4 |0 |Datum |+
+|Ease to use |4 |+ |Datum |+
+|Potabilty |3 |+ |Datum |0
+|Use of standard parts |3 |-|Datum |
+|Cost |3 |+ |Datum |
+
 

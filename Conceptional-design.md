@@ -9,6 +9,8 @@
 ## Activity 2:Function Tree
 
 ![Screenshot (3)](https://user-images.githubusercontent.com/105410110/172674432-abfa869c-1e1a-4e56-824e-0829332df006.png)
+****
+## Cluster Tree
 ## Activity 3:Morphological chart 
 |SI.NO |Subfunctions |Means 1 |Means 2 |
 |------|-------------|--------|--------|

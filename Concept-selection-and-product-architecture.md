@@ -15,10 +15,12 @@
 Task 2:Phug chart 
 |Design objectives |Weights |Design 1 |Design 2 |Design 3 |
 |------------------|--------|---------|---------|---------|
-|Safety |4 |0 |Datum |+
-|Ease to use |4 |+ |Datum |+
-|Potabilty |3 |+ |Datum |0
-|Use of standard parts |3 |-|Datum |
-|Cost |3 |+ |Datum |
-
+|Safety |4 |0 |Datum |+ |
+|Ease to use |4 |+ |Datum |+ |
+|Potabilty |3 |+ |Datum |0 |
+|Use of standard parts |3 |-|Datum |++ |
+|Cost |3 |+ |Datum |- |
+|score(+) |10 |0 |14 |
+|score(-) |-3 |0 |-3 |
+|total |7 |0 |11 |
 

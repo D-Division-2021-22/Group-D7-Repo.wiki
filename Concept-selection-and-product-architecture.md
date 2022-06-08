@@ -36,6 +36,24 @@ PRODUCT ARCHITECTURE
 Function clustering
 
 |<img src="https://user-images.githubusercontent.com/105410038/172695100-15884517-0815-4b77-afda-535cdbcec22a.png" width="500" height="500">|
+## TASK 3:Interaction Details
+| SI NO |Collecting | with sensing | with differentiation |
+|-------|-----------|--------------|----------------------|
+| 01    |Material interaction | ✔️ | ❌   |
+| 02    |Data interaction   |✔️    |  ❌  |
+| 03    |Spatial interaction | ❌    |   ❌  |
+
+| SI NO | Sensing | with collecting | with differentiation |
+|-------|---------|-----------------|----------------------|
+| 01    |Material interaction |✔️   | ✔️   |  ❌    |
+| 02    | Data interaction    |✔️    | ✔️  | ❌     |
+| 03    | spatial interaction |  ❌    | ❌     | ❌      |
+
+|SI NO | Differentiation | With sensing | With collecting |
+|------|-----------------|--------------|-----------------|
+| 01   | Material interaction | ✔️  |  ❌     |
+|02    | Data interaction     | ✔️     | ❌      |
+| 03   | spatial interaction  |  ❌    | ❌      |
 
 
 

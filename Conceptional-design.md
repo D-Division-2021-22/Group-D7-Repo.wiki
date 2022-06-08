@@ -4,8 +4,11 @@
 |1 |Sorting of fruits based on color |Battery should be used |
 |2 |Weighing the quantity of fruits |Battery should be rechargeable |
 |3 |Sorting all kinds of fruits |Battery should be long lasting |
-|4 |Accuracy in fruit sorting |Advanced algorithm should be used   
+|4 |Accuracy in fruit sorting |Advanced algorithm should be used 
 
+## Activity 2:Function Tree
+
+![Screenshot (3)](https://user-images.githubusercontent.com/105410110/172674432-abfa869c-1e1a-4e56-824e-0829332df006.png)
 ## Activity 3:Morphological chart 
 |SI.NO |Subfunctions |Means 1 |Means 2 |
 |------|-------------|--------|--------|

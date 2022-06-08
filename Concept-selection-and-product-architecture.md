@@ -20,7 +20,7 @@ Task 2:Phug chart
 |Potabilty |3 |+ |Datum |0 |
 |Use of standard parts |3 |-|Datum |++ |
 |Cost |3 |+ |Datum |- |
-|score(+) |10 |0 |14 |
-|score(-) |-3 |0 |-3 |
-|total |7 |0 |11 |
+|score(+) | |10 |0 |14 |
+|score(-) | |-3 |0 |-3 |
+|total | |7 |0 |11 |
 

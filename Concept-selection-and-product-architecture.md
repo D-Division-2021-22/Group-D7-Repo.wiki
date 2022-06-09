@@ -1,12 +1,14 @@
  Design 1:Varun 
  
- |<img src="https://user-images.githubusercontent.com/105410038/172683621-1fc5b217-5196-458e-966a-09c7f1874030.jpeg" width="300" height="300">|
+ |<img src="https://user-images.githubusercontent.com/105410038/172683621-1fc5b217-5196-458e-966a-09c7f1874030.jpeg" width="500" height="500">|
 
  Design 2:Suchitra
- |<img src="https://user-images.githubusercontent.com/105410038/172685504-48be87cd-d996-475f-a393-3075793a0906.png" width="300" height="300">|
+
+ |<img src="https://user-images.githubusercontent.com/105410038/172759415-163127e6-1df8-4af6-b2a7-5640ef41e57c.png" width="500" height="500">|
 
  Design 3:Neela 
- |<img src="https://user-images.githubusercontent.com/105410038/172693084-d5340681-4ac4-404f-933d-191879cd36cc.png" width="300" height="300">|
+
+ |<img src="https://user-images.githubusercontent.com/105410038/172693084-d5340681-4ac4-404f-933d-191879cd36cc.png" width="500" height="500">|
 
 
 

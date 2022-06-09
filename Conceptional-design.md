@@ -24,7 +24,7 @@
 |-----|-------------|---------|-------|-------|
 |  01 |Picking the fruits| Triangular flow |Manually | Manually |
 | 02  |Sorting the fruit |color |color | color |
-| 03  |Fruit packing device | conveyer belt |Vibratory feeder | conveyer belt |
+| 03  |Fruit packing device | conveyer belt |Conveyer belt | conveyer belt |
 | 04  |Fruit sorting sensor | color sensor |color sensor |color sensor |
 | 05  |Sorting bins | Plastic sorting bins |plastic sorting bins |cloth sorting bins|
 

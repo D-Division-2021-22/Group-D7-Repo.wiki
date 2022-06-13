@@ -13,6 +13,7 @@
 
 
 
+
  Task 1: Assigning weights to objectives
 |Objectives |Weights |
 |-----------|--------|

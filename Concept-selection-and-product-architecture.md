@@ -37,7 +37,9 @@ Task 2:Phug chart
 
 Selected concept
 
-|<img src="https://user-images.githubusercontent.com/105410038/172694302-e9888558-9e6d-4dab-b772-42d708b41c63.jpg" width="300" height="300" >|
+|<img src="https://user-images.githubusercontent.com/105410038/173313696-764f1695-575b-4d60-ba93-c407c485a256.png" width="500" height="500">|
+
+
 
 PRODUCT ARCHITECTURE
 

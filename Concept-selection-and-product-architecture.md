@@ -9,7 +9,7 @@
 
  Design 3:Neela 
 
- |<img src="https://user-images.githubusercontent.com/105410038/172693084-d5340681-4ac4-404f-933d-191879cd36cc.png" width="500" height="500">|
+ |<img src="https://user-images.githubusercontent.com/105410038/173313696-764f1695-575b-4d60-ba93-c407c485a256.png" width="500" height="500">|
 
 
 

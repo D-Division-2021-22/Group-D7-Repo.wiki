@@ -2,14 +2,13 @@
  
  |<img src="https://user-images.githubusercontent.com/105410038/172683621-1fc5b217-5196-458e-966a-09c7f1874030.jpeg" width="500" height="500">|
 
- Design 2:Suchitra
-
- |<img src="https://user-images.githubusercontent.com/105410038/181423004-910f1f49-ae2a-4a18-9a2f-691ce143abce.png" width="500" height="500">|
-
- Design 3:Neela 
+ Design 2:Neela 
 
  |<img src="https://user-images.githubusercontent.com/105410038/173313696-764f1695-575b-4d60-ba93-c407c485a256.png" width="500" height="500">|
 
+ Design 3:Suchitra
+
+ |<img src="https://user-images.githubusercontent.com/105410038/181423004-910f1f49-ae2a-4a18-9a2f-691ce143abce.png" width="500" height="500">|
 
 
 

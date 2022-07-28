@@ -35,7 +35,7 @@ Task 2:Phug chart
 
 Selected concept
 
-|<img src="https://user-images.githubusercontent.com/105410038/173313696-764f1695-575b-4d60-ba93-c407c485a256.png" width="500" height="500">|
+<img src="https://user-images.githubusercontent.com/105410038/173313696-764f1695-575b-4d60-ba93-c407c485a256.png" width="500" height="500">|
 
 
 

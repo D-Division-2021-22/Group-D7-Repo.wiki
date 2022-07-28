@@ -27,11 +27,11 @@ Task 2:Phug chart
 |Safety |8 |0 |Datum |+ |
 |Ease to use |4 |+ |Datum |+ |
 |Potabilty |6 |+ |Datum |0 |
-|Use of standard parts |3 |-|Datum |++ |
+|Use of standard parts |4 |-|Datum |++ |
 |Cost |6 |+ |Datum |- |
-|score(+) | |10 |0 |14 |
-|score(-) | |-3 |0 |-3 |
-|total | |7 |0 |11 |
+|score(+) | |16 |0 |20 |
+|score(-) | |-4 |0 |-4 |
+|total | |12 |0 |16 |
 
 Selected concept
 

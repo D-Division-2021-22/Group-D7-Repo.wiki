@@ -4,7 +4,7 @@
 
  Design 2:Suchitra
 
- |
+ |<img src="https://user-images.githubusercontent.com/105410038/181423004-910f1f49-ae2a-4a18-9a2f-691ce143abce.png" width="500" height="500">|
 
  Design 3:Neela 
 

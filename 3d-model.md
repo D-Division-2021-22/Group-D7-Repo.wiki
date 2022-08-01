@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/105410038/182092990-f335f570-8a29-4819-a17a-8fb215c89f07.png)
 
-##calculation of 3d model
+calculation of 3d model
 
 conveyor Belt
 *length=60cm
@@ -27,11 +27,8 @@ Total mass M = 0.3 + 0.496
              = 0.796kg
 
 Torque
-T=F*r
- =0.796*3
- =2.388Ncm
-FOS= 2.388*1.5
-   = 3.582
+T=F*r =0.796*3=2.388Ncm
+FOS= 2.388*1.5= 3.582
 
 power
 P=(2*3.142*60*2.388)/60

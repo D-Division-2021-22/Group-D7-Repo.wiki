@@ -22,7 +22,9 @@ Mass = density*volume = gcm^-3*1/cm^3
      = 1.34*370.19
      = 496.05g
      = 0.496kg
+
 Mass of fruit = 0.3kg
+
 Total mass M = 0.3 + 0.496
              = 0.796kg
 

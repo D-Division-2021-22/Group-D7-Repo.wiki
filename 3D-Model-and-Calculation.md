@@ -42,5 +42,6 @@ power
 
 P=(2*3.142*60*2.388)/60
  =15.006 watt
+
 DC motor of 60rpm
    

@@ -8,6 +8,7 @@ conveyor Belt
 volume of conveyor belt,v1= l*b*h
                           = 60*12*0.2
                           = 144cm^3
+
 *Bearing
 radius=3cm Diameter=6cm
 volume of sphere= 4/3*pi(3)^3

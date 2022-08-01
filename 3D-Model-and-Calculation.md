@@ -11,13 +11,18 @@ volume of conveyor belt,v1= l*b*h
                           = 144cm^3
 
 *Bearing
+
 radius=3cm Diameter=6cm
+
 volume of sphere= 4/3*pi(3)^3
                 = 113.09cm^3
+
  for two bearings = 2*113.09
                   = 226.19cm^3
+
 Mass of conveyor system = density*volume
 density of rubber = 1.34gcm^-3
+
 Mass = density*volume = gcm^-3*1/cm^3
      = 1.34*370.19
      = 496.05g

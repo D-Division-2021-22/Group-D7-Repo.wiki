@@ -35,7 +35,7 @@ Total mass M = 0.3 + 0.496
 
 Torque
 
-T=F*r =0.796*3=2.388Ncm
+T=F*r =0.796*3 =2.388Ncm
 FOS= 2.388*1.5= 3.582
 
 power

@@ -33,7 +33,8 @@ Mass of fruit = 0.3kg
 Total mass M = 0.3 + 0.496
              = 0.796kg
 
-Torque
+#|Torque|
+
 T=F*r =0.796*3=2.388Ncm
 FOS= 2.388*1.5= 3.582
 

@@ -62,4 +62,6 @@ P=(2* 3.142 * 60 *2.208)/60
       =15.006 watt
 
 DC motor of 60rpm
+
+ so the adapter needed of 12v
    

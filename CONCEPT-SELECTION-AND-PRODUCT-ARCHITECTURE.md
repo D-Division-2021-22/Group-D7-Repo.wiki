@@ -15,11 +15,11 @@
  Task 1: Assigning weights to objectives
 |Objectives |Weights |
 |-----------|--------|
-|Safety |10 |
-|Ease to use |5 |
-|Potability |10 |
-|Use of standard parts |5 |
-|Cost |10 |
+|Safety |8 |
+|Ease to use |4|
+|Potability |6 |
+|Use of standard parts |4 |
+|Cost |6 |
   
 Task 2:Phug chart 
 |Design objectives |Weights |Design 1 |Design 2 |Design 3 |
